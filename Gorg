@@ -1,0 +1,144 @@
+<!DOCTYPE html><html lang="hy">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Հայկական Գորգագործություն — Պատմություն և Արվեստ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f4f4f4;
+            color: #333;
+            line-height: 1.6;
+        }
+        header {
+            background-color: #8B4513;
+            color: #fff;
+            padding: 20px 0;
+            text-align: center;
+        }
+        nav {
+            background-color: #A0522D;
+            padding: 10px 0;
+        }
+        nav ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+            text-align: center;
+        }
+        nav ul li {
+            display: inline-block;
+            margin: 0 15px;
+        }
+        nav ul li a {
+            color: #fff;
+            text-decoration: none;
+            font-weight: bold;
+        }
+        nav ul li a:hover {
+            text-decoration: underline;
+        }
+        main {
+            padding: 20px;
+            max-width: 1200px;
+            margin: auto;
+            background-color: #fff;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        h1 { color: #fff; }
+        h2, h3, h4 { color: #8B4513; }
+        .section-content {
+            margin-bottom: 40px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 20px;
+        }
+        .image-placeholder {
+            text-align: center;
+            margin: 15px 0;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 6px;
+        }
+        footer {
+            background-color: #333;
+            color: #fff;
+            text-align: center;
+            padding: 10px 0;
+            margin-top: 20px;
+        }
+        footer a { color: #fff; }
+    </style>
+</head>
+<body><header>
+    <h1>Մաթեմատիկան գորգագործության մեջ</h1>
+    <p>Կրթական հարթակ սկսնակ գորգագործների և մշակույթի սիրահարների համար</p>
+</header><nav>
+    <ul>
+        <li><a href="#home">Գլխավոր</a></li>
+        <li><a href="https://hy.wikipedia.org/wiki/Հայկական_գորգ#Հայ_գորգագործության_պատմությունը" target="_blank">Պատմություն և Մշակույթ</a></li>
+        <li><a href="https://hy.wikipedia.org/wiki/Հայկական_գորգ" target="_blank">Գորգերի Տեսակները</a></li>
+        <li><a href="#process">Գորգագործություն (Գործընթաց)</a></li>
+        <li><a href="#history">Պատմական Գորգեր</a></li>
+        <li><a href="#symbols">Զարդանախշեր</a></li>
+        <li><a href="#contact">Կապ</a></li>
+    </ul>
+</nav><main><section id="home" class="section-content">
+    <h2>Բարի գալուստ գորգի կախարդական աշխարհ</h2>
+    <p>Մեր կայքը նվիրված է հայկական գորգագործության հարուստ ժառանգությանը։ Այստեղ կարող եք ծանոթանալ պատմությանը, տեխնիկաներին և խորհրդանիշերին։</p>
+    <div class="image-placeholder">
+        <img src="https://armland.am/wp-content/uploads/2025/02/հայկական-գորգ.webp" alt="Հայկական գորգ">
+    </div>
+</section><section id="process" class="section-content">
+    <h2>Գորգագործություն՝ քայլ առ քայլ</h2><article>
+    <h3>1․ Նյութերի ընտրություն</h3>
+    <p>Որակյալ գորգի հիմքը բնական բուրդն է, որը նախապես մշակվում և ներկվում է բնական գույներով։</p>
+    <div class="image-placeholder">
+        <a href="https://www.youtube.com/shorts/LCdkAHbF1Uw" target="_blank">
+            <img src="https://evnmag.com/page_files/images/Honey/Sona-Makarian.jpg" alt="Բուրդի պատրաստում">
+        </a>
+    </div>
+</article>
+
+<article>
+    <h3>2․ Հյուսելու գործընթաց</h3>
+    <p>Հյուսումը կատարվում է դազգահի վրա՝ հանգույց առ հանգույց ստեղծելով նախշը։</p>
+    <div class="image-placeholder">
+        <a href="https://www.youtube.com/watch?v=ETEo-VuOuKc" target="_blank">
+            <img src="https://www.gatmuseum.am/images/mijocarumner/2022/gatamanor/IMG_0020.JPG" alt="Գորգի հյուսում">
+        </a>
+    </div>
+</article>
+
+<article>
+    <h3>3․ Մաթեմատիկան գորգագործության մեջ</h3>
+    <p>Գորգերի նախշերը հիմնված են սիմետրիայի, կրկնության և երկրաչափական հաշվարկների վրա, որոնք ապահովում են հավասարակշռություն և ներդաշնակություն։</p>
+</article>
+
+<article>
+    <h3>4․ Գորգի հանգույցներ</h3>
+    <p>Գորգի հանգույցները լինում են սիմետրիկ և ասիմետրիկ՝ ազդելով գորգի խտության և որակի վրա։</p>
+    <p><a href="https://www.youtube.com/shorts/tRlnCmeKySc" target="_blank">Դիտել տեսանյութը հանգույցների մասին</a></p>
+</article>
+
+</section><section id="history" class="section-content">
+    <h2>Ամենահին հայկական գորգը՝ «Պազիրիկ»</h2>
+    <div class="image-placeholder">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/d/d4/Pazyrykfull.jpg" alt="Պազիրիկ գորգ">
+    </div>
+</section><section id="symbols" class="section-content">
+    <h2>Զարդանախշեր և խորհրդանիշեր</h2>
+    <p><strong>Վիշապ</strong> — ուժի, ջրի և պաշտպանիչ էներգիայի խորհրդանիշ։</p>
+    <p><strong>Կենաց ծառ</strong> — կյանքի շարունակականություն և վերածնունդ։</p>
+    <p><strong>Խաչանախշ</strong> — պաշտպանություն և հավերժություն։</p>
+    <p><strong>Երկրաչափական ձևեր</strong> — կարգ, հավասարակշռություն և անսահմանություն։</p>
+</section><section id="contact" class="section-content">
+    <h2>Կապ մեզ հետ</h2>
+    <p>Էլ․ հասցե՝ <a href="mailto:info@haygorg.com">info@haygorg.com</a></p>
+</section></main><footer>
+    <p>&copy; 2025 Հայկական Գորգագործություն</p>
+</footer></body>
+</html>
